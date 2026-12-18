@@ -21,6 +21,8 @@ recruitment-forecasting-model/
 ├── .gitignore
 ├── requirements.txt          # Python dependencies
 └── README.md
+```
+---
 
 ## Track 1 — Data Engineering, Preprocessing & EDA (Completed)
 
