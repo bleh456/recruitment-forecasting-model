@@ -1,0 +1,29 @@
+{
+  "split_method": "chronological date boundary (no hire date shared)",
+  "time_key": "DateofHire",
+  "requested_test_size": 0.2,
+  "cutoff_date": "2014-11-10",
+  "n_rows_total": 311,
+  "n_train": 245,
+  "n_test": 66,
+  "train_date_range": {
+    "start": "2006-01-09",
+    "end": "2014-09-30"
+  },
+  "test_date_range": {
+    "start": "2014-11-10",
+    "end": "2018-07-09"
+  },
+  "hire_date_overlap": 0,
+  "emp_id_overlap": 0,
+  "target_distribution": {
+    "train": {
+      "0": 149,
+      "1": 96
+    },
+    "test": {
+      "0": 58,
+      "1": 8
+    }
+  }
+}
