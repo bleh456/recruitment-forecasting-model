@@ -1,0 +1,45 @@
+{
+  "source_train": "data\\processed\\train.csv",
+  "source_test": "data\\processed\\test.csv",
+  "output_train": "data\\processed\\train_features.csv",
+  "output_test": "data\\processed\\test_features.csv",
+  "n_train": 245,
+  "n_test": 66,
+  "time_key": "DateofHire",
+  "engineered_features": [
+    "hires_prior_30d",
+    "hires_prior_90d",
+    "hires_prior_365d",
+    "cumulative_prior_hires",
+    "days_since_prev_hire",
+    "hire_year",
+    "hire_month",
+    "hire_quarter",
+    "hire_dayofweek",
+    "hire_is_weekend",
+    "hire_month_sin",
+    "hire_month_cos",
+    "hire_quarter_sin",
+    "hire_quarter_cos",
+    "age_at_hire_years",
+    "days_hire_to_review",
+    "review_date_missing"
+  ],
+  "causal_volume_assumption": "Prior hiring counts use only dates strictly before the current hire date; same-day hires are excluded. No future dates are used.",
+  "leakage_warning_columns": [
+    "DateofTermination",
+    "TermReason",
+    "EmploymentStatus",
+    "Termd"
+  ],
+  "post_hire_timing_warning": [
+    "days_hire_to_review",
+    "LastPerformanceReview_Date"
+  ],
+  "notes": [
+    "Termd is the target and must not be used as a predictor.",
+    "Termination-related columns are outcome leakage for Termd classification.",
+    "If forecasting future hiring demand instead of employee turnover, treat target and leakage list accordingly.",
+    "Any imputation/scaling/encoding for Track 2 must be fit on train only."
+  ]
+}
