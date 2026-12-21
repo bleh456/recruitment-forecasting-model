@@ -1,0 +1,50 @@
+{
+  "target": "monthly hire count (DateofHire aggregated to month start)",
+  "split_cutoff_date": "2014-11-10",
+  "train_window": [
+    "2011-01",
+    "2014-10"
+  ],
+  "validation_window": [
+    "2013-11",
+    "2014-10"
+  ],
+  "test_window": [
+    "2014-11",
+    "2018-07"
+  ],
+  "eval_modes": {
+    "multi_step": "one forecast of the whole test period from the end of train",
+    "rolling_1step": "refit monthly on all data up to t-1, predict t (comparable with ML lag-feature models)"
+  },
+  "sarima": {
+    "order": [
+      2,
+      0,
+      1
+    ],
+    "seasonal_order": [
+      1,
+      1,
+      1,
+      12
+    ],
+    "val_rmse": 2.728,
+    "train_aic": 192.46
+  },
+  "prophet": {
+    "changepoint_prior_scale": 0.5,
+    "seasonality_prior_scale": 1.0,
+    "seasonality_mode": "additive",
+    "yearly_fourier": 5,
+    "val_rmse": 4.093
+  },
+  "ma_windows": [
+    3,
+    6,
+    12
+  ],
+  "best_baseline_full_test": "naive",
+  "mape_definition": "computed on months with actual > 0 only; WAPE also reported",
+  "predictions_clipped_at_zero": true
+}

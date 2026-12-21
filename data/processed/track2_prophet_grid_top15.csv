@@ -1,0 +1,16 @@
+changepoint_prior_scale,seasonality_prior_scale,seasonality_mode,yearly_fourier,val_rmse,val_mae
+0.5,1.0,additive,5,4.093,3.424
+0.5,10.0,additive,5,4.096,3.423
+0.5,1.0,multiplicative,3,4.209,3.821
+0.5,10.0,multiplicative,3,4.213,3.828
+0.5,1.0,multiplicative,5,4.228,3.578
+0.5,10.0,multiplicative,5,4.484,3.744
+0.5,1.0,additive,3,4.703,4.071
+0.5,10.0,additive,3,4.757,4.083
+0.05,1.0,multiplicative,5,5.239,4.106
+0.1,10.0,multiplicative,5,5.267,4.119
+0.05,10.0,multiplicative,5,5.267,4.119
+0.1,1.0,multiplicative,5,5.28,4.132
+0.01,1.0,multiplicative,5,5.282,4.133
+0.1,1.0,additive,5,5.288,3.96
+0.05,10.0,additive,5,5.289,3.96
