@@ -51,3 +51,13 @@ Full details and reproduction steps: [`src/track-01/README.md`](src/track-01/REA
 - Split: `data/processed/train.csv`, `data/processed/test.csv`, `data/processed/split_metadata.json`
 - EDA: `docs/track1_eda_report.md`, `docs/figures/track01/`
 - Features: `data/processed/train_features.csv`, `data/processed/test_features.csv`, `docs/feature_engineering_log.md`
+
+---
+
+## Track 2 — Forecasting Model Development (In progress)
+
+Details: [`src/track-02/README.md`](src/track-02/README.md)
+
+**Member 1 — Statistical time-series (completed):** naive / seasonal naive / moving-average baselines, SARIMA(2,0,1)(1,1,1)12 and Prophet on monthly hire counts (train 2011-01 → 2014-10, test 2014-11 → 2018-07). Report: `docs/track2_statistical_models.md`. Metrics: `data/processed/track2_statistical_metrics.csv`.
+
+**Member 2 — ML models & final forecast:** pending.
