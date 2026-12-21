@@ -1,0 +1,32 @@
+Department,Position,roster_employees,role_category,assumed_lead_time_days,estimate_basis
+Admin Offices,Accountant I,3,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+Admin Offices,Administrative Assistant,3,entry/support,30,Editable planning assumption; not measured from HRDataset_v14
+Admin Offices,Shared Services Manager,1,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+Admin Offices,Sr. Accountant,2,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+Executive Office,President & CEO,1,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,BI Developer,4,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,BI Director,1,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,CIO,1,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,Data Analyst,8,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,Data Architect,1,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,Database Administrator,5,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,Enterprise Architect,1,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,IT Director,1,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,IT Manager - DB,2,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,IT Manager - Infra,1,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,IT Manager - Support,1,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,IT Support,8,entry/support,30,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,Network Engineer,5,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,Principal Data Architect,1,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,Senior BI Developer,3,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,Sr. DBA,2,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+IT/IS,Sr. Network Engineer,5,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+Production,Director of Operations,1,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+Production,Production Manager,14,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+Production,Production Technician I,137,entry/support,30,Editable planning assumption; not measured from HRDataset_v14
+Production,Production Technician II,57,entry/support,30,Editable planning assumption; not measured from HRDataset_v14
+Sales,Area Sales Manager,27,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+Sales,Director of Sales,1,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+Sales,Sales Manager,3,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
+Software Engineering,Software Engineer,10,professional/technical,45,Editable planning assumption; not measured from HRDataset_v14
+Software Engineering,Software Engineering Manager,1,specialist/managerial,60,Editable planning assumption; not measured from HRDataset_v14
