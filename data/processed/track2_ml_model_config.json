@@ -1,0 +1,72 @@
+{
+  "target": "monthly hire count",
+  "split_cutoff_date": "2014-11-10",
+  "train_window": [
+    "2011-01",
+    "2014-10"
+  ],
+  "validation_window": [
+    "2013-11",
+    "2014-10"
+  ],
+  "test_window": [
+    "2014-11",
+    "2018-07"
+  ],
+  "features": {
+    "lags": [
+      1,
+      2,
+      3,
+      6,
+      12
+    ],
+    "rolling_windows": [
+      3,
+      6,
+      12
+    ],
+    "calendar": [
+      "month_sin",
+      "month_cos",
+      "year_index"
+    ],
+    "causality": "Lagged counts and rolling statistics use only months strictly before the prediction month.",
+    "warmup": "Months before 2011 are used only for causal lag/rolling feature context, not model fitting.",
+    "track1_integration": {
+      "source_files": [
+        "train_features.csv",
+        "test_features.csv"
+      ],
+      "columns": [
+        "hires_prior_30d",
+        "hires_prior_90d",
+        "hires_prior_365d",
+        "cumulative_prior_hires",
+        "days_since_prev_hire",
+        "hire_month_sin",
+        "hire_month_cos"
+      ],
+      "aggregation": "Monthly mean of Track 1 causal employee-level features.",
+      "timing": "Monthly Track 1 aggregates are shifted one month before use; future values are forward-filled from the latest observed month."
+    }
+  },
+  "selected_parameters": {
+    "random_forest": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "max_features": 1.0
+    },
+    "xgboost": {
+      "n_estimators": 300,
+      "max_depth": 1,
+      "learning_rate": 0.1
+    }
+  },
+  "selected_model": "sarima",
+  "selection_rule": "Lowest recursive 12-month validation RMSE across all statistical, baseline, and ML models.",
+  "test_evaluation": "Rolling one-step ahead; test actual counts are added to history only after that month's predictions.",
+  "future_horizon_months": 6,
+  "future_predictions_clipped_at_zero": true
+}

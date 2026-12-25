@@ -1,0 +1,10 @@
+model,family,validation_rmse,validation_mae,validation_mape,test_rolling_rmse,test_rolling_mae,test_rolling_mape,test_rolling_wape,test_first_6m_rmse,test_first_6m_mae,test_first_6m_mape,test_first_6m_wape,selected_by_validation
+sarima,statistical,2.728,2.137,40.563,3.483,2.262,141.062,154.238,4.261,3.138,36.95,47.065,True
+xgboost,machine_learning,3.023,2.618,33.274,3.06,2.34,107.252,159.544,3.689,2.892,30.038,43.377,False
+random_forest,machine_learning,3.278,2.682,38.102,2.838,2.172,99.117,148.086,4.05,3.242,30.153,48.625,False
+seasonal_naive,baseline,3.452,2.583,57.537,4.384,2.733,156.044,186.364,4.262,2.833,49.091,42.5,False
+prophet,statistical,4.093,3.424,55.937,3.422,2.138,124.795,145.757,6.871,5.533,98.263,82.998,False
+moving_avg_3,baseline,4.301,3.833,45.391,2.715,1.585,108.423,108.081,6.378,5.611,153.434,84.167,False
+moving_avg_6,baseline,4.311,3.833,45.852,2.419,1.659,119.059,113.131,4.628,4.306,118.725,64.583,False
+moving_avg_12,baseline,4.58,3.833,47.004,2.765,2.048,109.693,139.646,4.989,4.736,114.451,71.042,False
+naive,baseline,6.468,4.833,100.0,3.194,1.711,110.282,116.667,7.979,7.333,192.348,110.0,False
