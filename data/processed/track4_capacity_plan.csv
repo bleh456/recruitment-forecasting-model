@@ -1,0 +1,67 @@
+hire_month,forecast_model,Department,Position,role_share,role_category,assumed_lead_time_days,forecast_hires,target_hire_date,ideal_sourcing_start,sourcing_start,expected_hire_date,delay_days,start_overdue,recruiter_hours
+2018-08-01,sarima,Admin Offices,Shared Services Manager,0.048,specialist/managerial,60,0.0,2018-08-15,2018-06-16,2018-08-01,2018-09-30,46,True,0.0
+2018-08-01,sarima,IT/IS,BI Developer,0.19,professional/technical,45,0.0,2018-08-15,2018-07-01,2018-08-01,2018-09-15,31,True,0.0
+2018-08-01,sarima,IT/IS,BI Director,0.048,specialist/managerial,60,0.0,2018-08-15,2018-06-16,2018-08-01,2018-09-30,46,True,0.0
+2018-08-01,sarima,IT/IS,Data Architect,0.048,professional/technical,45,0.0,2018-08-15,2018-07-01,2018-08-01,2018-09-15,31,True,0.0
+2018-08-01,sarima,IT/IS,Senior BI Developer,0.143,professional/technical,45,0.0,2018-08-15,2018-07-01,2018-08-01,2018-09-15,31,True,0.0
+2018-08-01,sarima,IT/IS,Sr. DBA,0.048,professional/technical,45,0.0,2018-08-15,2018-07-01,2018-08-01,2018-09-15,31,True,0.0
+2018-08-01,sarima,IT/IS,Sr. Network Engineer,0.048,professional/technical,45,0.0,2018-08-15,2018-07-01,2018-08-01,2018-09-15,31,True,0.0
+2018-08-01,sarima,Production,Production Manager,0.048,specialist/managerial,60,0.0,2018-08-15,2018-06-16,2018-08-01,2018-09-30,46,True,0.0
+2018-08-01,sarima,Production,Production Technician I,0.19,entry/support,30,0.0,2018-08-15,2018-07-16,2018-08-01,2018-08-31,16,True,0.0
+2018-08-01,sarima,Production,Production Technician II,0.143,entry/support,30,0.0,2018-08-15,2018-07-16,2018-08-01,2018-08-31,16,True,0.0
+2018-08-01,sarima,Sales,Area Sales Manager,0.048,specialist/managerial,60,0.0,2018-08-15,2018-06-16,2018-08-01,2018-09-30,46,True,0.0
+2018-09-01,sarima,Admin Offices,Shared Services Manager,0.048,specialist/managerial,60,0.04,2018-09-15,2018-07-17,2018-08-01,2018-09-30,15,True,1.403
+2018-09-01,sarima,IT/IS,BI Developer,0.19,professional/technical,45,0.16,2018-09-15,2018-08-01,2018-08-01,2018-09-15,0,False,4.01
+2018-09-01,sarima,IT/IS,BI Director,0.048,specialist/managerial,60,0.04,2018-09-15,2018-07-17,2018-08-01,2018-09-30,15,True,1.403
+2018-09-01,sarima,IT/IS,Data Architect,0.048,professional/technical,45,0.04,2018-09-15,2018-08-01,2018-08-01,2018-09-15,0,False,1.002
+2018-09-01,sarima,IT/IS,Senior BI Developer,0.143,professional/technical,45,0.12,2018-09-15,2018-08-01,2018-08-01,2018-09-15,0,False,3.007
+2018-09-01,sarima,IT/IS,Sr. DBA,0.048,professional/technical,45,0.04,2018-09-15,2018-08-01,2018-08-01,2018-09-15,0,False,1.002
+2018-09-01,sarima,IT/IS,Sr. Network Engineer,0.048,professional/technical,45,0.04,2018-09-15,2018-08-01,2018-08-01,2018-09-15,0,False,1.002
+2018-09-01,sarima,Production,Production Manager,0.048,specialist/managerial,60,0.04,2018-09-15,2018-07-17,2018-08-01,2018-09-30,15,True,1.403
+2018-09-01,sarima,Production,Production Technician I,0.19,entry/support,30,0.16,2018-09-15,2018-08-16,2018-08-16,2018-09-15,0,False,2.406
+2018-09-01,sarima,Production,Production Technician II,0.143,entry/support,30,0.12,2018-09-15,2018-08-16,2018-08-16,2018-09-15,0,False,1.804
+2018-09-01,sarima,Sales,Area Sales Manager,0.048,specialist/managerial,60,0.04,2018-09-15,2018-07-17,2018-08-01,2018-09-30,15,True,1.403
+2018-10-01,sarima,Admin Offices,Shared Services Manager,0.048,specialist/managerial,60,0.0,2018-10-15,2018-08-16,2018-08-16,2018-10-15,0,False,0.0
+2018-10-01,sarima,IT/IS,BI Developer,0.19,professional/technical,45,0.0,2018-10-15,2018-08-31,2018-08-31,2018-10-15,0,False,0.0
+2018-10-01,sarima,IT/IS,BI Director,0.048,specialist/managerial,60,0.0,2018-10-15,2018-08-16,2018-08-16,2018-10-15,0,False,0.0
+2018-10-01,sarima,IT/IS,Data Architect,0.048,professional/technical,45,0.0,2018-10-15,2018-08-31,2018-08-31,2018-10-15,0,False,0.0
+2018-10-01,sarima,IT/IS,Senior BI Developer,0.143,professional/technical,45,0.0,2018-10-15,2018-08-31,2018-08-31,2018-10-15,0,False,0.0
+2018-10-01,sarima,IT/IS,Sr. DBA,0.048,professional/technical,45,0.0,2018-10-15,2018-08-31,2018-08-31,2018-10-15,0,False,0.0
+2018-10-01,sarima,IT/IS,Sr. Network Engineer,0.048,professional/technical,45,0.0,2018-10-15,2018-08-31,2018-08-31,2018-10-15,0,False,0.0
+2018-10-01,sarima,Production,Production Manager,0.048,specialist/managerial,60,0.0,2018-10-15,2018-08-16,2018-08-16,2018-10-15,0,False,0.0
+2018-10-01,sarima,Production,Production Technician I,0.19,entry/support,30,0.0,2018-10-15,2018-09-15,2018-09-15,2018-10-15,0,False,0.0
+2018-10-01,sarima,Production,Production Technician II,0.143,entry/support,30,0.0,2018-10-15,2018-09-15,2018-09-15,2018-10-15,0,False,0.0
+2018-10-01,sarima,Sales,Area Sales Manager,0.048,specialist/managerial,60,0.0,2018-10-15,2018-08-16,2018-08-16,2018-10-15,0,False,0.0
+2018-11-01,sarima,Admin Offices,Shared Services Manager,0.048,specialist/managerial,60,0.02,2018-11-15,2018-09-16,2018-09-16,2018-11-15,0,False,0.695
+2018-11-01,sarima,IT/IS,BI Developer,0.19,professional/technical,45,0.079,2018-11-15,2018-10-01,2018-10-01,2018-11-15,0,False,1.986
+2018-11-01,sarima,IT/IS,BI Director,0.048,specialist/managerial,60,0.02,2018-11-15,2018-09-16,2018-09-16,2018-11-15,0,False,0.695
+2018-11-01,sarima,IT/IS,Data Architect,0.048,professional/technical,45,0.02,2018-11-15,2018-10-01,2018-10-01,2018-11-15,0,False,0.496
+2018-11-01,sarima,IT/IS,Senior BI Developer,0.143,professional/technical,45,0.06,2018-11-15,2018-10-01,2018-10-01,2018-11-15,0,False,1.489
+2018-11-01,sarima,IT/IS,Sr. DBA,0.048,professional/technical,45,0.02,2018-11-15,2018-10-01,2018-10-01,2018-11-15,0,False,0.496
+2018-11-01,sarima,IT/IS,Sr. Network Engineer,0.048,professional/technical,45,0.02,2018-11-15,2018-10-01,2018-10-01,2018-11-15,0,False,0.496
+2018-11-01,sarima,Production,Production Manager,0.048,specialist/managerial,60,0.02,2018-11-15,2018-09-16,2018-09-16,2018-11-15,0,False,0.695
+2018-11-01,sarima,Production,Production Technician I,0.19,entry/support,30,0.079,2018-11-15,2018-10-16,2018-10-16,2018-11-15,0,False,1.191
+2018-11-01,sarima,Production,Production Technician II,0.143,entry/support,30,0.06,2018-11-15,2018-10-16,2018-10-16,2018-11-15,0,False,0.894
+2018-11-01,sarima,Sales,Area Sales Manager,0.048,specialist/managerial,60,0.02,2018-11-15,2018-09-16,2018-09-16,2018-11-15,0,False,0.695
+2018-12-01,sarima,Admin Offices,Shared Services Manager,0.048,specialist/managerial,60,0.0,2018-12-15,2018-10-16,2018-10-16,2018-12-15,0,False,0.0
+2018-12-01,sarima,IT/IS,BI Developer,0.19,professional/technical,45,0.0,2018-12-15,2018-10-31,2018-10-31,2018-12-15,0,False,0.0
+2018-12-01,sarima,IT/IS,BI Director,0.048,specialist/managerial,60,0.0,2018-12-15,2018-10-16,2018-10-16,2018-12-15,0,False,0.0
+2018-12-01,sarima,IT/IS,Data Architect,0.048,professional/technical,45,0.0,2018-12-15,2018-10-31,2018-10-31,2018-12-15,0,False,0.0
+2018-12-01,sarima,IT/IS,Senior BI Developer,0.143,professional/technical,45,0.0,2018-12-15,2018-10-31,2018-10-31,2018-12-15,0,False,0.0
+2018-12-01,sarima,IT/IS,Sr. DBA,0.048,professional/technical,45,0.0,2018-12-15,2018-10-31,2018-10-31,2018-12-15,0,False,0.0
+2018-12-01,sarima,IT/IS,Sr. Network Engineer,0.048,professional/technical,45,0.0,2018-12-15,2018-10-31,2018-10-31,2018-12-15,0,False,0.0
+2018-12-01,sarima,Production,Production Manager,0.048,specialist/managerial,60,0.0,2018-12-15,2018-10-16,2018-10-16,2018-12-15,0,False,0.0
+2018-12-01,sarima,Production,Production Technician I,0.19,entry/support,30,0.0,2018-12-15,2018-11-15,2018-11-15,2018-12-15,0,False,0.0
+2018-12-01,sarima,Production,Production Technician II,0.143,entry/support,30,0.0,2018-12-15,2018-11-15,2018-11-15,2018-12-15,0,False,0.0
+2018-12-01,sarima,Sales,Area Sales Manager,0.048,specialist/managerial,60,0.0,2018-12-15,2018-10-16,2018-10-16,2018-12-15,0,False,0.0
+2019-01-01,sarima,Admin Offices,Shared Services Manager,0.048,specialist/managerial,60,0.066,2019-01-15,2018-11-16,2018-11-16,2019-01-15,0,False,2.302
+2019-01-01,sarima,IT/IS,BI Developer,0.19,professional/technical,45,0.263,2019-01-15,2018-12-01,2018-12-01,2019-01-15,0,False,6.576
+2019-01-01,sarima,IT/IS,BI Director,0.048,specialist/managerial,60,0.066,2019-01-15,2018-11-16,2018-11-16,2019-01-15,0,False,2.302
+2019-01-01,sarima,IT/IS,Data Architect,0.048,professional/technical,45,0.066,2019-01-15,2018-12-01,2018-12-01,2019-01-15,0,False,1.644
+2019-01-01,sarima,IT/IS,Senior BI Developer,0.143,professional/technical,45,0.197,2019-01-15,2018-12-01,2018-12-01,2019-01-15,0,False,4.932
+2019-01-01,sarima,IT/IS,Sr. DBA,0.048,professional/technical,45,0.066,2019-01-15,2018-12-01,2018-12-01,2019-01-15,0,False,1.644
+2019-01-01,sarima,IT/IS,Sr. Network Engineer,0.048,professional/technical,45,0.066,2019-01-15,2018-12-01,2018-12-01,2019-01-15,0,False,1.644
+2019-01-01,sarima,Production,Production Manager,0.048,specialist/managerial,60,0.066,2019-01-15,2018-11-16,2018-11-16,2019-01-15,0,False,2.302
+2019-01-01,sarima,Production,Production Technician I,0.19,entry/support,30,0.263,2019-01-15,2018-12-16,2018-12-16,2019-01-15,0,False,3.946
+2019-01-01,sarima,Production,Production Technician II,0.143,entry/support,30,0.197,2019-01-15,2018-12-16,2018-12-16,2019-01-15,0,False,2.959
+2019-01-01,sarima,Sales,Area Sales Manager,0.048,specialist/managerial,60,0.066,2019-01-15,2018-11-16,2018-11-16,2019-01-15,0,False,2.302

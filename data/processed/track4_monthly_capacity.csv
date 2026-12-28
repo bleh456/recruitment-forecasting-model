@@ -1,0 +1,7 @@
+month,hires_wanted,active_requisitions,reqs_per_recruiter,recruiter_hours_needed,recruiter_hours_available,utilisation_pct,over_capacity,demand_complete
+2018-08-01,0.0,0.706,0.706,12.051,120.0,10.042,False,True
+2018-09-01,0.842,0.513,0.513,8.491,120.0,7.076,False,True
+2018-10-01,0.0,0.35,0.35,5.968,120.0,4.973,False,True
+2018-11-01,0.417,0.326,0.326,5.468,120.0,4.556,False,True
+2018-12-01,0.0,1.158,1.158,19.765,120.0,16.471,False,False
+2019-01-01,1.381,0.624,0.624,10.485,120.0,8.738,False,False
