@@ -114,10 +114,12 @@ The full table (every model, both modes and both windows) is in
 - Import `evaluate()` from `src/track-02/forecast_metrics.py` so MAPE and WAPE are
   defined the same way for both families.
 - Same test months: 2014-11 → 2018-07 (`track2_monthly_hires.csv`, `split == "test"`).
-- If a statistical model wins, `track2_statistical_future_forecast.csv` already
-  holds a 6-month forecast (2018-08 → 2019-01) from SARIMA and Prophet refit on
-  all observed months, with 80% intervals. Both forecast 0–1.4 hires per month,
-  in line with the recent low level.
+- The unified comparison and validation-selected all-model forecast are
+  documented in [`track2_ml_models.md`](track2_ml_models.md), with outputs
+  `data/processed/track2_model_comparison.csv` and
+  `data/processed/track2_future_forecast.csv`. The original statistical-only
+  forecasts and their 80% intervals remain in
+  `data/processed/track2_statistical_future_forecast.csv`.
 
 ## 7. Outputs
 

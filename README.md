@@ -54,10 +54,34 @@ Full details and reproduction steps: [`src/track-01/README.md`](src/track-01/REA
 
 ---
 
-## Track 2 — Forecasting Model Development (In progress)
+## Track 2 — Forecasting Model Development (Completed)
 
 Details: [`src/track-02/README.md`](src/track-02/README.md)
 
-**Member 1 — Statistical time-series (completed):** naive / seasonal naive / moving-average baselines, SARIMA(2,0,1)(1,1,1)12 and Prophet on monthly hire counts (train 2011-01 → 2014-10, test 2014-11 → 2018-07). Report: `docs/track2_statistical_models.md`. Metrics: `data/processed/track2_statistical_metrics.csv`.
+**Member 1 — Statistical time-series (completed):**
+naive / seasonal-naive / moving-average baselines, SARIMA(2,0,1)(1,1,1)12, and
+Prophet are fitted on monthly hire counts. The chronological train window is
+2011-01 → 2014-10 and the test window is 2014-11 → 2018-07.
+Report: [`docs/track2_statistical_models.md`](docs/track2_statistical_models.md).
+Metrics: [`data/processed/track2_statistical_metrics.csv`](data/processed/track2_statistical_metrics.csv).
 
-**Member 2 — ML models & final forecast:** pending.
+**Member 2 — ML models & final forecast (completed):**
+Random Forest and XGBoost use causal monthly lag/rolling features and monthly
+aggregates from Track 1's `train_features.csv` and `test_features.csv`.
+Eligible aggregate features are shifted by one month, while termination,
+post-hire, and unrelated employee fields are excluded.
+
+The unified statistical-vs-ML comparison is in
+[`data/processed/track2_model_comparison.csv`](data/processed/track2_model_comparison.csv).
+SARIMA is selected by the lowest recursive validation RMSE (2.728 hires/month).
+The six-month historical forecast for August 2018–January 2019 is in
+[`data/processed/track2_future_forecast.csv`](data/processed/track2_future_forecast.csv).
+Details: [`docs/track2_ml_models.md`](docs/track2_ml_models.md).
+
+### Track 2 reproduction
+
+```powershell
+pip install -r requirements.txt
+python src\track-02\statistical_models.py
+python src\track-02\ml_forecasting.py
+```
