@@ -1,0 +1,81 @@
+{
+  "capacity_context": {
+    "total_hires": 2.6399999999999997,
+    "forecast_model": "sarima",
+    "department_demand": {
+      "Admin Offices": 0.126,
+      "IT/IS": 1.383,
+      "Production": 1.005,
+      "Sales": 0.126
+    },
+    "total_recruiter_hours": 62.23,
+    "overdue_roles": 15,
+    "avg_delay_days": 6.53
+  },
+  "assumptions": {
+    "value_factor": 0.08,
+    "base_cph_map": {
+      "Employee Referral": 1500.0,
+      "Website": 2200.0,
+      "On-line Web application": 2400.0,
+      "LinkedIn": 4200.0,
+      "Indeed": 3500.0,
+      "Google Search": 3200.0,
+      "CareerBuilder": 3600.0,
+      "Diversity Job Fair": 4800.0,
+      "Other": 4000.0
+    },
+    "note": "Channel base costs are planning assumptions because track3_source_performance.csv has no spend columns."
+  },
+  "charts_generated": [
+    "E:\\project\\project\\recruitment-forecasting-model\\docs\\figures\\track04\\01_channel_roi_comparison.png",
+    "E:\\project\\project\\recruitment-forecasting-model\\docs\\figures\\track04\\02_budget_scenarios.png"
+  ],
+  "scenarios": [
+    {
+      "scenario": "baseline",
+      "target_demand_hires": 2.64,
+      "optimized_budget": 5932.26,
+      "historical_budget": 9316.21,
+      "budget_delta_vs_hist": -3383.95,
+      "avg_cph_optimized": 2247.07,
+      "avg_cph_historical": 3528.87,
+      "expected_retained_hires": 2.108,
+      "historical_retained_hires": 1.758,
+      "retained_hires_gain": 0.35,
+      "net_value": 5784.92,
+      "estimated_recruiter_hours": 62.23,
+      "top_channel": "Website"
+    },
+    {
+      "scenario": "low_budget",
+      "target_demand_hires": 2.244,
+      "optimized_budget": 4111.04,
+      "historical_budget": 7918.78,
+      "budget_delta_vs_hist": -3807.74,
+      "avg_cph_optimized": 1832.01,
+      "avg_cph_historical": 3528.87,
+      "expected_retained_hires": 1.967,
+      "historical_retained_hires": 1.494,
+      "retained_hires_gain": 0.473,
+      "net_value": 6925.71,
+      "estimated_recruiter_hours": 52.9,
+      "top_channel": "Website"
+    },
+    {
+      "scenario": "high_growth",
+      "target_demand_hires": 3.696,
+      "optimized_budget": 8920.2,
+      "historical_budget": 13042.69,
+      "budget_delta_vs_hist": -4122.49,
+      "avg_cph_optimized": 2413.47,
+      "avg_cph_historical": 3528.87,
+      "expected_retained_hires": 2.842,
+      "historical_retained_hires": 2.461,
+      "retained_hires_gain": 0.381,
+      "net_value": 6895.24,
+      "estimated_recruiter_hours": 87.12,
+      "top_channel": "Website"
+    }
+  ]
+}
