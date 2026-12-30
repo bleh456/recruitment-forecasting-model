@@ -85,3 +85,40 @@ pip install -r requirements.txt
 python src\track-02\statistical_models.py
 python src\track-02\ml_forecasting.py
 ```
+
+---
+
+## Power BI Recruitment Analytics Dashboard
+
+An interactive four-page Power BI dashboard was developed to present
+the key findings from the recruitment forecasting project.
+
+### Dashboard Pages
+
+**Page 1 — Overview**
+- Employee overview and workforce KPIs.
+- Department-wise employee distribution.
+- Recruitment source distribution.
+- Hiring trends and workforce performance.
+
+**Page 2 — Hiring Forecast**
+- Historical monthly hiring trends.
+- Statistical and machine learning model comparison.
+- Future hiring demand forecast.
+- Actual vs predicted hiring analysis.
+
+**Page 3 — Source Analysis**
+- Recruitment source performance.
+- Employee retention and attrition analysis.
+- Recruitment channel effectiveness.
+- Source-level recruitment ROI.
+
+**Page 4 — Budget & Capacity**
+- Recruitment budget scenarios.
+- Expected retained hires.
+- Monthly recruiter capacity.
+- Recruiter workload and utilization.
+
+### Dashboard File
+
+`dashboard/Recruitment_Analytics_Dashboard.pbix`
